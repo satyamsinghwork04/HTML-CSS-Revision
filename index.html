@@ -27,24 +27,107 @@
     <meta property="og:title" content="HTML and CSS Revision" />
   </head>
   <body>
-    <h1>Intro to Revision of HTML and CSS</h1>
-    <h2>This if first sub heading!</h2>
-    <p>
-      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus autem
-      placeat mollitia nihil eum ullam adipisci neque ipsam et facilis. Modi
-      fugit commodi perspiciatis temporibus ducimus nemo explicabo molestiae
-      sunt? Atque cupiditate, repellat eaque nostrum ad facere voluptates quasi
-      voluptatibus mollitia, sequi, natus libero itaque? Nostrum quas fuga nulla
-      similique perferendis iste error officiis? Omnis excepturi itaque dolorum
-      beatae reprehenderit.
-    </p>
+    <div id="heading" class="divider">
+      <!-- The H1 has higher priporty over h2 and so on tags. So if there are 2 websites with same title and almost same content then the one which had h1 tag will be visible over the h2 or so on tags(h3,h4,etc..) -->
+      <h1>Intro to Revision of HTML and CSS</h1>
+      <h2>This if first sub heading!</h2>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Minus autem
+        placeat mollitia nihil eum ullam adipisci neque ipsam et facilis. Modi
+        fugit commodi perspiciatis temporibus ducimus nemo explicabo molestiae
+        sunt? Atque cupiditate, repellat eaque nostrum ad facere voluptates
+        quasi voluptatibus mollitia, sequi, natus libero itaque? Nostrum quas
+        fuga nulla similique perferendis iste error officiis? Omnis excepturi
+        itaque dolorum beatae reprehenderit.
+      </p>
 
-    <h2>This is second sub heading</h2>
-    <p>
-      Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
-      reprehenderit ipsum earum sit ducimus blanditiis error nemo! Atque dolore,
-      eum voluptas quas sint veniam obcaecati deserunt fugit animi reiciendis
-      repudiandae.
-    </p>
+      <h2>This is second sub heading</h2>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas
+        reprehenderit ipsum earum sit ducimus blanditiis error nemo! Atque
+        dolore, eum voluptas quas sint veniam obcaecati deserunt fugit animi
+        reiciendis repudiandae.
+      </p>
+    </div>
+
+    <!-- These are some of the tags we can use.... -->
+    <div class="Tags">
+      <div id="italic" class="divider">
+        <p>Italic Tag :</p>
+        <p>
+          The tag makes the text go italize i.e.
+          <i><code>&lt;i&gt;</code>(italic)</i> or
+          <em><code>&lt;em&gt;</code>(empasize)</em>
+        </p>
+      </div>
+
+      <div id="Bold" class="divider">
+        <p>Bold Tag :</p>
+        <p>
+          The tag makes the text go Bold i.e.
+          <b><code>&lt;b&gt;</code>(bold)</b> or
+          <strong><code>&lt;strong&gt;</code>(strong)</strong>
+        </p>
+      </div>
+      <div id="Underline" class="divider">
+        <p>Underline Tag (<code>&lt;u&gt;</code>) :</p>
+        <p>
+          This is for underlineing the text or value
+          <u><strong>The is the underline value using ( u tag)</strong></u>
+        </p>
+      </div>
+      <div id="Pre" class="divider">
+        <p>Delete Tag(Strike Out tag) : <code>&lt;del&gt;</code></p>
+        <p>
+          This is the tag which is used for striking out the text eg.
+          <b><del>This text is striked out</del></b>
+        </p>
+      </div>
+      <div id="Pre" class="divider">
+        <p>Pre Tag(Pre-Formatted Tag) : <code>&lt;pre&gt;</code></p>
+        <p>
+          This is a pre-formated tag(pre), It is used for writing the text and
+          the way it would be written under this tag.. The same way it will be
+          visible
+          <b>
+            <pre>
+        This text is in new line
+        This
+        Word is in
+        new   
+              line
+              and Everything is visible how its written in
+              In the IDE
+              will be same here
+              in UI
+            </pre>
+          </b>
+        </p>
+      </div>
+      <div id="quote" class="divider">
+        <p>Q(Quote Tag) : <code>&lt;q&gt;</code></p>
+        <p>
+          It make the tag difine inside as double quotes eg.
+
+          <b><q>This text is double quoted using q tag</q></b>
+        </p>
+      </div>
+      <div id="superscript" class="divider">
+        <p>sup (Super Script Tag) : <code>&lt;sup&gt;</code></p>
+        <p>
+          This is commenly used for footnote or exponent value or other
+          scenarios where text needs to appear above base line. Exmaple.
+          <b>This needs to be 10<sup>th</sup> place</b>
+        </p>
+      </div>
+      <div id="sub-script" class="divider">
+        <p>sub (sub script Tag) : <code>&lt;sub&gt;</code></p>
+        <p>
+          This is similar to Super Script but the text will appear below the
+          base line, like we do have in chemical formulas Exmaple.
+          <b>H<sub>2</sub>0 is the molicular formular for Water.</b>
+        </p>
+      </div>
+    </div>
   </body>
 </html>
